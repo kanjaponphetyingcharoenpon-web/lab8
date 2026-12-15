@@ -2,11 +2,19 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+	if (x>=65 && x<=90) {
+        if (x==65) {
+            return 'Z';
+        }
+       x = x-1; 
+       return x;
+    }else {
+        return '0';
+        
+    }
 }
 
 int main(){
-	//Test Case
 	cout << before('A') << "\n";
 	cout << before('B') << "\n";
 	cout << before('P') << "\n";
